@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Shelf – BookNook</title>
+  </head>
+
+  <body>
+
+    <!-- ==========================================
+         HEADER — Logo + Navigation
+    =========================================== -->
+    <header>
+
+      <a href="index.html">📚 BookNook</a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" aria-label="Open menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+    <main>
+
+
+      <!-- ---- PAGE HEADING ---- -->
+      <section aria-labelledby="shelf-heading">
+        <h1 id="shelf-heading">📊 My Shelf</h1>
+        <p>Your saved books and reading progress.</p>
+      </section>
+
+
+      <!-- ---- READING STATISTICS ----
+           3 boxes: 12 Total | 5 Reading | 7 Finished
+      -->
+      <section aria-labelledby="stats-heading">
+
+        <h2 id="stats-heading">Reading Statistics</h2>
+
+        <div>
+
+          <div>
+            <p>📚</p>
+            <p>12</p>
+            <p>Total Books</p>
+          </div>
+
+          <div>
+            <p>📖</p>
+            <p>5</p>
+            <p>Reading</p>
+          </div>
+
+          <div>
+            <p>✅</p>
+            <p>7</p>
+            <p>Finished</p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ---- FILTER TABS + SORT ---- -->
+      <section>
+
+        <!-- Filter Buttons -->
+        <div role="group" aria-label="Filter by reading status">
+          <button type="button">All</button>
+          <button type="button">Want to Read</button>
+          <button type="button">Reading</button>
+          <button type="button">Finished</button>
+        </div>
+
+        <!-- Sort Dropdown -->
+        <label for="sort-select">Sort by:</label>
+        <select id="sort-select" name="sort">
+          <option value="title">Title</option>
+          <option value="author">Author</option>
+          <option value="date">Date Added</option>
+        </select>
+
+      </section>
+
+
+      <!-- ---- BOOK CARDS ---- -->
+      <section aria-labelledby="books-heading">
+
+        <h2 id="books-heading">Your Books</h2>
+
+        <div>
+
+          <!-- Shelf Card 1 -->
+          <article>
+            <img
+              src="assets/images/cover-dune.jpg"
+              alt="Book cover of Dune by Frank Herbert"
+              width="80"
+              height="110"
+            />
+            <h3>Dune</h3>
+            <p>Frank Herbert</p>
+            <p>⭐ 4.7</p>
+            <p>Reading</p>
+          </article>
+
+          <!-- Shelf Card 2 -->
+          <article>
+            <img
+              src="assets/images/cover-1984.jpg"
+              alt="Book cover of 1984 by George Orwell"
+              width="80"
+              height="110"
+            />
+            <h3>1984</h3>
+            <p>George Orwell</p>
+            <p>⭐ 4.5</p>
+            <p>Want to Read</p>
+          </article>
+
+          <!-- Shelf Card 3 -->
+          <article>
+            <img
+              src="assets/images/cover-harrypotter.jpg"
+              alt="Book cover of Harry Potter by J.K. Rowling"
+              width="80"
+              height="110"
+            />
+            <h3>Harry Potter</h3>
+            <p>J.K. Rowling</p>
+            <p>⭐ 4.8</p>
+            <p>Finished</p>
+          </article>
+
+          <!-- Shelf Card 4 -->
+          <article>
+            <img
+              src="assets/images/cover-lifeofpi.jpg"
+              alt="Book cover of Life of Pi by Yann Martel"
+              width="80"
+              height="110"
+            />
+            <h3>Life of Pi</h3>
+            <p>Yann Martel</p>
+            <p>⭐ 4.5</p>
+            <p>Reading</p>
+          </article>
+
+        </div>
+
+      </section>
+
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer>
+      <p>📚 BookNook</p>
+      <p>Read More. Live Better.</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 BookNook. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Hobbit – BookNook</title>
+  </head>
+
+  <body>
+
+    <!-- ==========================================
+         HEADER — Logo + Navigation
+    =========================================== -->
+    <header>
+
+      <a href="index.html">📚 BookNook</a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" aria-label="Open menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+    <main>
+
+      <!-- Back link -->
+      <a href="search.html">&larr; Back to Search</a>
+
+
+      <!-- ---- BOOK DETAILS ----
+           Desktop: Large cover (left) | Info (right)
+           Mobile: Cover top, info below
+      -->
+      <section aria-labelledby="book-title">
+
+        <div>
+
+          <!-- LEFT: Book Cover -->
+          <div>
+            <img
+              src="assets/images/cover-hobbit.jpg"
+              alt="Book cover of The Hobbit by J.R.R. Tolkien"
+              width="220"
+              height="300"
+            />
+          </div>
+
+          <!-- RIGHT: Book Information -->
+          <div>
+
+            <!-- Title — only H1 on this page -->
+            <h1 id="book-title">The Hobbit</h1>
+
+            <!-- Author -->
+            <p>J.R.R. Tolkien</p>
+
+            <!-- Rating -->
+            <p>⭐ 4.6 <span>(12,352 ratings)</span></p>
+
+            <hr />
+
+            <!-- Description -->
+            <p>
+              Bilbo Baggins, a hobbit, embarks on an unexpected adventure with
+              a group of dwarves to reclaim their homeland.
+            </p>
+
+            <!-- Book Meta Details -->
+            <ul>
+              <li>
+                <strong>Published:</strong> 1937
+              </li>
+              <li>
+                <strong>Subjects:</strong> Fantasy
+              </li>
+              <li>
+                <strong>Pages:</strong> 310
+              </li>
+            </ul>
+
+            <hr />
+
+            <!-- Reading Status Update Form -->
+            <form action="#" method="post">
+
+              <label for="reading-status">Change Status:</label>
+
+              <select id="reading-status" name="reading-status">
+                <option value="">-- Select status --</option>
+                <option value="want-to-read" selected>Want to Read</option>
+                <option value="reading">Reading</option>
+                <option value="finished">Finished</option>
+              </select>
+
+              <button type="submit">Update</button>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer>
+      <p>📚 BookNook</p>
+      <p>Read More. Live Better.</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 BookNook. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

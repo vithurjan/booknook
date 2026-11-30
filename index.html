@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookNook – Your Personal Reading Tracker</title>
+  </head>
+
+  <body>
+
+    <!-- ==========================================
+         HEADER — Logo + Navigation
+    =========================================== -->
+    <header>
+
+      <!-- Logo -->
+      <a href="index.html">📚 BookNook</a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile hamburger button (JS controls open/close on Day 4) -->
+      <button type="button" aria-label="Open menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+    <main>
+
+
+      <!-- ---- HERO SECTION ----
+           Left: Title + Subtitle + CTA button
+           Right: Hero image
+      -->
+      <section aria-labelledby="hero-heading">
+
+        <!-- Hero Text -->
+        <div>
+          <h1 id="hero-heading">
+            Discover. Read. <br />Track.
+          </h1>
+          <p>Your personal reading companion for a smarter, happier you.</p>
+          <a href="search.html">Start Searching →</a>
+        </div>
+
+        <!-- Hero Image -->
+        <div>
+          <img
+            src="assets/images/hero-books.png"
+            alt="A stack of colourful books illustration"
+            width="400"
+            height="300"
+          />
+        </div>
+
+      </section>
+
+
+      <!-- ---- FEATURED BOOKS SECTION ---- -->
+      <section aria-labelledby="featured-heading">
+
+        <h2 id="featured-heading">Featured Books</h2>
+
+        <!-- Book Cards -->
+        <div>
+
+          <!-- Book Card 1 -->
+          <article>
+            <img
+              src="assets/images/cover-hobbit.jpg"
+              alt="Book cover of The Hobbit by J.R.R. Tolkien"
+              width="120"
+              height="160"
+            />
+            <h3>The Hobbit</h3>
+            <p>J.R.R. Tolkien</p>
+            <p>⭐ 4.6</p>
+          </article>
+
+          <!-- Book Card 2 -->
+          <article>
+            <img
+              src="assets/images/cover-dune.jpg"
+              alt="Book cover of Dune by Frank Herbert"
+              width="120"
+              height="160"
+            />
+            <h3>Dune</h3>
+            <p>Frank Herbert</p>
+            <p>⭐ 4.7</p>
+          </article>
+
+          <!-- Book Card 3 -->
+          <article>
+            <img
+              src="assets/images/cover-1984.jpg"
+              alt="Book cover of 1984 by George Orwell"
+              width="120"
+              height="160"
+            />
+            <h3>1984</h3>
+            <p>George Orwell</p>
+            <p>⭐ 4.5</p>
+          </article>
+
+          <!-- Book Card 4 -->
+          <article>
+            <img
+              src="assets/images/cover-harrypotter.jpg"
+              alt="Book cover of Harry Potter by J.K. Rowling"
+              width="120"
+              height="160"
+            />
+            <h3>Harry Potter</h3>
+            <p>J.K. Rowling</p>
+            <p>⭐ 4.8</p>
+          </article>
+
+        </div>
+
+      </section>
+
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer>
+      <p>📚 BookNook</p>
+      <p>Read More. Live Better.</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 BookNook. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

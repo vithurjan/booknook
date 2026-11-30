@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Books – BookNook</title>
+  </head>
+
+  <body>
+
+    <!-- ==========================================
+         HEADER — Logo + Navigation
+    =========================================== -->
+    <header>
+
+      <a href="index.html">📚 BookNook</a>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" aria-label="Open menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+    <main>
+
+
+      <!-- ---- SEARCH HEADING + FORM ---- -->
+      <section aria-labelledby="search-heading">
+
+        <h1 id="search-heading">🔍 Search Books</h1>
+        <p>Find your next great read from Open Library.</p>
+
+        <!-- Search Form -->
+        <form role="search" action="#" method="get">
+
+          <label for="search-input">Search by title or author:</label>
+
+          <input
+            type="search"
+            id="search-input"
+            name="q"
+            placeholder="Search by title or author..."
+            autocomplete="off"
+          />
+
+          <button type="submit">🔍</button>
+
+        </form>
+
+      </section>
+
+
+      <!-- ---- SEARCH RESULTS ---- -->
+      <section aria-labelledby="results-heading">
+
+        <h2 id="results-heading">Search Results <span>(24 found)</span></h2>
+
+        <!-- Results Grid -->
+        <div>
+
+          <!-- Result Card 1 -->
+          <article>
+            <img
+              src="assets/images/cover-alchemist.jpg"
+              alt="Book cover of The Alchemist by Paulo Coelho"
+              width="100"
+              height="140"
+            />
+            <h3>The Alchemist</h3>
+            <p>Paulo Coelho</p>
+            <p>⭐ 4.8</p>
+            <button type="button">Add to Shelf</button>
+          </article>
+
+          <!-- Result Card 2 -->
+          <article>
+            <img
+              src="assets/images/cover-lifeofpi.jpg"
+              alt="Book cover of Life of Pi by Yann Martel"
+              width="100"
+              height="140"
+            />
+            <h3>Life of Pi</h3>
+            <p>Yann Martel</p>
+            <p>⭐ 4.5</p>
+            <button type="button">Add to Shelf</button>
+          </article>
+
+          <!-- Result Card 3 -->
+          <article>
+            <img
+              src="assets/images/cover-mockingbird.jpg"
+              alt="Book cover of To Kill a Mockingbird by Harper Lee"
+              width="100"
+              height="140"
+            />
+            <h3>To Kill a Mockingbird</h3>
+            <p>Harper Lee</p>
+            <p>⭐ 4.6</p>
+            <button type="button">Add to Shelf</button>
+          </article>
+
+          <!-- Result Card 4 -->
+          <article>
+            <img
+              src="assets/images/cover-pride.jpg"
+              alt="Book cover of Pride and Prejudice by Jane Austen"
+              width="100"
+              height="140"
+            />
+            <h3>Pride and Prejudice</h3>
+            <p>Jane Austen</p>
+            <p>⭐ 4.6</p>
+            <button type="button">Add to Shelf</button>
+          </article>
+
+        </div>
+
+      </section>
+
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer>
+      <p>📚 BookNook</p>
+      <p>Read More. Live Better.</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="search.html">Search</a></li>
+          <li><a href="shelf.html">My Shelf</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 BookNook. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
