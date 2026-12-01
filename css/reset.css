@@ -1,1 +1,108 @@
-/* reset.css — CSS will be added on Day 3 */
+/* =============================================
+   reset.css
+   Purpose : Remove inconsistent default styles
+             that different browsers apply so that
+             every browser starts from the same base.
+   ============================================= */
+
+
+/* 1. Box-sizing
+      By default, width does not include padding
+      or border. This rule changes that so that
+      width means the full visible size. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+/* 2. Remove default margin and padding
+      Browsers add margin to headings, paragraphs,
+      lists, and other elements by default.
+      We remove them here so we can add our own
+      spacing deliberately in styles.css. */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+}
+
+
+/* 3. Base font size and line height
+      Setting these on html lets us use rem units
+      throughout the project. 1rem = 16px. */
+html {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+/* 4. Body defaults
+      Inherit the font so every element uses the
+      same font family set later in styles.css. */
+body {
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+
+/* 5. Remove list bullets and numbers
+      nav lists and book lists should not show
+      bullet points by default. */
+ul,
+ol {
+  list-style: none;
+}
+
+
+/* 6. Links
+      Remove the default underline. We will add
+      our own link styles in styles.css. */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* 7. Images
+      Make all images responsive by default so
+      they never overflow their container.
+      display: block removes the small gap that
+      appears below images inside inline context. */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* 8. Buttons
+      Remove the default border, background, and
+      cursor so we can style buttons from scratch. */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font: inherit;
+}
+
+
+/* 9. Form elements
+      Inputs and selects inherit the page font
+      by default in some browsers but not others.
+      This fixes that. */
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+
+/* 10. Horizontal rule
+       Remove the default border style so hr
+       can be styled freely. */
+hr {
+  border: none;
+  border-top: 1px solid currentColor;
+}
