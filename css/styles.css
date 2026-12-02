@@ -10,19 +10,64 @@ header {
 .logo-link {
   display: flex;
   align-items: center;
+  gap: var(--space-3);
 }
 
 .logo-image {
-  height: 44px;
+  height: 40px;
   width: auto;
-  max-width: 180px;
   object-fit: contain;
-  mix-blend-mode: screen;
 }
 
-@media (max-width: 480px) {
+.site-name {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-light);
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.nav-link {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-light);
+  padding: var(--space-2) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--color-text-light);
+  border-bottom-color: var(--color-accent);
+  outline: none;
+}
+
+.menu-btn {
+  display: none;
+  font-size: var(--font-size-xl);
+  color: var(--color-text-light);
+}
+
+@media (max-width: 768px) {
+  .nav-list {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
   .logo-image {
-    height: 32px;
-    max-width: 130px;
+    height: 30px;
+  }
+
+  .site-name {
+    font-size: var(--font-size-lg);
   }
 }
