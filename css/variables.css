@@ -1,1 +1,51 @@
+:root {
+  --color-primary:         #1a1a2e;
+  --color-accent:          #4a7c59;
+  --color-accent-hover:    #3a6147;
+  --color-background:      #faf8f2;
+  --color-surface:         #ffffff;
+  --color-border:          #e0ddd5;
+  --color-text-primary:    #1a1a2e;
+  --color-text-secondary:  #555555;
+  --color-text-muted:      #888888;
+  --color-text-light:      #ffffff;
+  --color-status-want:     #e07b39;
+  --color-status-reading:  #3a7bd5;
+  --color-status-finished: #4a7c59;
 
+  --font-heading:          Georgia, "Times New Roman", serif;
+  --font-body:             "Segoe UI", Arial, sans-serif;
+
+  --font-size-sm:          0.875rem;
+  --font-size-base:        1rem;
+  --font-size-md:          1.125rem;
+  --font-size-lg:          1.25rem;
+  --font-size-xl:          1.5rem;
+  --font-size-2xl:         2rem;
+  --font-size-3xl:         2.5rem;
+
+  --font-weight-normal:    400;
+  --font-weight-medium:    500;
+  --font-weight-semibold:  600;
+  --font-weight-bold:      700;
+
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  --max-width:     1200px;
+  --header-height: 64px;
+}
