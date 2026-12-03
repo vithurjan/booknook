@@ -1,164 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Shelf – BookNook</title>
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/variables.css" />
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
 
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Shelf – BookNook</title>
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
 
-    <header>
+<body>
 
-      <a href="index.html" class="logo-link">
-        <img src="assets/images/BookNook logo.png" alt="BookNook Logo" class="logo-image" />
-      </a>
+  <header>
 
-      <nav aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="search.html" class="nav-link">Search</a></li>
-          <li><a href="shelf.html" class="nav-link">My Shelf</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
+    <a href="index.html" class="logo-link">
+      <img src="assets/images/BookNook logo.png" alt="BookNook Logo" class="logo-image" />
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="search.html" class="nav-link">Search</a></li>
+        <li><a href="shelf.html" class="nav-link">My Shelf</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+      &#9776;
+    </button>
+
+  </header>
+
+  <main>
+
+    <section aria-labelledby="shelf-heading">
+      <h1 id="shelf-heading">My Shelf</h1>
+      <p>Your saved books and reading progress.</p>
+    </section>
+
+    <section aria-labelledby="stats-heading">
+
+      <h2 id="stats-heading">Reading Statistics</h2>
+
+      <div>
+        <div>
+          <p>12</p>
+          <p>Total Books</p>
+        </div>
+        <div>
+          <p>5</p>
+          <p>Reading</p>
+        </div>
+        <div>
+          <p>7</p>
+          <p>Finished</p>
+        </div>
+      </div>
+
+    </section>
+
+    <section aria-labelledby="filter-heading">
+
+      <h2 id="filter-heading">Filter and Sort</h2>
+
+      <div role="group" aria-label="Filter by reading status">
+        <button type="button">All</button>
+        <button type="button">Want to Read</button>
+        <button type="button">Reading</button>
+        <button type="button">Finished</button>
+      </div>
+
+      <label for="sort-select">Sort by:</label>
+      <select id="sort-select" name="sort">
+        <option value="title">Title</option>
+        <option value="author">Author</option>
+        <option value="date">Date Added</option>
+      </select>
+
+    </section>
+
+    <section class="shelf-section" aria-labelledby="books-heading">
+
+      <h2 id="books-heading" class="section-title">Your Books</h2>
+
+      <div class="book-grid">
+
+        <article class="book-card">
+          <img src="assets/images/cover-dune.jpg" alt="Book cover of Dune by Frank Herbert" class="book-cover" />
+          <div class="book-info">
+            <h3 class="book-title">Dune</h3>
+            <p class="book-author">Frank Herbert</p>
+            <span class="status-badge status-reading">Reading</span>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="assets/images/cover-1984.jpg" alt="Book cover of 1984 by George Orwell" class="book-cover" />
+          <div class="book-info">
+            <h3 class="book-title">1984</h3>
+            <p class="book-author">George Orwell</p>
+            <span class="status-badge status-want">Want to Read</span>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="assets/images/cover-harrypotter.jpg" alt="Book cover of Harry Potter by J.K. Rowling"
+            class="book-cover" />
+          <div class="book-info">
+            <h3 class="book-title">Harry Potter</h3>
+            <p class="book-author">J.K. Rowling</p>
+            <span class="status-badge status-finished">Finished</span>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="assets/images/cover-lifeofpi.jpg" alt="Book cover of Life of Pi by Yann Martel"
+            class="book-cover" />
+          <div class="book-info">
+            <h3 class="book-title">Life of Pi</h3>
+            <p class="book-author">Yann Martel</p>
+            <span class="status-badge status-reading">Reading</span>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">BookNook</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="search.html" class="footer-link">Search</a></li>
+          <li><a href="shelf.html" class="footer-link">My Shelf</a></li>
+          <li><a href="about.html" class="footer-link">About</a></li>
         </ul>
       </nav>
+      <p class="footer-copy">&copy; 2026 BookNook. All rights reserved.</p>
+    </div>
+  </footer>
 
-      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
-        &#9776;
-      </button>
+  <script src="js/main.js"></script>
+</body>
 
-    </header>
-
-    <main>
-
-      <section aria-labelledby="shelf-heading">
-        <h1 id="shelf-heading">My Shelf</h1>
-        <p>Your saved books and reading progress.</p>
-      </section>
-
-      <section aria-labelledby="stats-heading">
-
-        <h2 id="stats-heading">Reading Statistics</h2>
-
-        <div>
-          <div>
-            <p>12</p>
-            <p>Total Books</p>
-          </div>
-          <div>
-            <p>5</p>
-            <p>Reading</p>
-          </div>
-          <div>
-            <p>7</p>
-            <p>Finished</p>
-          </div>
-        </div>
-
-      </section>
-
-      <section aria-labelledby="filter-heading">
-
-        <h2 id="filter-heading">Filter and Sort</h2>
-
-        <div role="group" aria-label="Filter by reading status">
-          <button type="button">All</button>
-          <button type="button">Want to Read</button>
-          <button type="button">Reading</button>
-          <button type="button">Finished</button>
-        </div>
-
-        <label for="sort-select">Sort by:</label>
-        <select id="sort-select" name="sort">
-          <option value="title">Title</option>
-          <option value="author">Author</option>
-          <option value="date">Date Added</option>
-        </select>
-
-      </section>
-
-      <section aria-labelledby="books-heading">
-
-        <h2 id="books-heading">Your Books</h2>
-
-        <div>
-
-          <article>
-            <img
-              src="assets/images/cover-dune.jpg"
-              alt="Book cover of Dune by Frank Herbert"
-              width="80"
-              height="110"
-            />
-            <h3>Dune</h3>
-            <p>Frank Herbert</p>
-            <p>4.7</p>
-            <p>Reading</p>
-          </article>
-
-          <article>
-            <img
-              src="assets/images/cover-1984.jpg"
-              alt="Book cover of 1984 by George Orwell"
-              width="80"
-              height="110"
-            />
-            <h3>1984</h3>
-            <p>George Orwell</p>
-            <p>4.5</p>
-            <p>Want to Read</p>
-          </article>
-
-          <article>
-            <img
-              src="assets/images/cover-harrypotter.jpg"
-              alt="Book cover of Harry Potter by J.K. Rowling"
-              width="80"
-              height="110"
-            />
-            <h3>Harry Potter</h3>
-            <p>J.K. Rowling</p>
-            <p>4.8</p>
-            <p>Finished</p>
-          </article>
-
-          <article>
-            <img
-              src="assets/images/cover-lifeofpi.jpg"
-              alt="Book cover of Life of Pi by Yann Martel"
-              width="80"
-              height="110"
-            />
-            <h3>Life of Pi</h3>
-            <p>Yann Martel</p>
-            <p>4.5</p>
-            <p>Reading</p>
-          </article>
-
-        </div>
-
-      </section>
-
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <p class="footer-brand">BookNook</p>
-        <nav aria-label="Footer navigation">
-          <ul class="footer-nav-list">
-            <li><a href="index.html" class="footer-link">Home</a></li>
-            <li><a href="search.html" class="footer-link">Search</a></li>
-            <li><a href="shelf.html" class="footer-link">My Shelf</a></li>
-            <li><a href="about.html" class="footer-link">About</a></li>
-          </ul>
-        </nav>
-        <p class="footer-copy">&copy; 2026 BookNook. All rights reserved.</p>
-      </div>
-    </footer>
-
-    <script src="js/main.js"></script>
-  </body>
 </html>
