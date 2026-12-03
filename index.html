@@ -35,63 +35,67 @@
     <main>
 
       <section class="hero-section" aria-labelledby="hero-heading">
-        <h1 id="hero-heading" class="hero-title">Your Next Favourite Book Starts Here</h1>
-        <p class="hero-subtitle">Discover books, build your personal reading shelf, and keep track of your reading journey with BookNook.</p>
+        <h1 id="hero-heading" class="hero-title">Discover. Read. Track.</h1>
+        <p class="hero-subtitle">Your personal reading companion for a smarter, happier you.</p>
         <a href="search.html" class="hero-btn">Start Searching</a>
       </section>
 
-      <section aria-labelledby="featured-heading">
+      <section class="featured-section" aria-labelledby="featured-heading">
 
-        <h2 id="featured-heading">Featured Books</h2>
+        <h2 id="featured-heading" class="section-title">Featured Books</h2>
 
-        <div>
+        <div class="book-grid">
 
-          <article>
+          <article class="book-card">
             <img
               src="assets/images/cover-hobbit.jpg"
               alt="Book cover of The Hobbit by J.R.R. Tolkien"
-              width="120"
-              height="160"
+              class="book-cover"
             />
-            <h3>The Hobbit</h3>
-            <p>J.R.R. Tolkien</p>
-            <p>4.6</p>
+            <div class="book-info">
+              <h3 class="book-title">The Hobbit</h3>
+              <p class="book-author">J.R.R. Tolkien</p>
+              <span class="status-badge status-reading">Reading</span>
+            </div>
           </article>
 
-          <article>
+          <article class="book-card">
             <img
               src="assets/images/cover-dune.jpg"
               alt="Book cover of Dune by Frank Herbert"
-              width="120"
-              height="160"
+              class="book-cover"
             />
-            <h3>Dune</h3>
-            <p>Frank Herbert</p>
-            <p>4.7</p>
+            <div class="book-info">
+              <h3 class="book-title">Dune</h3>
+              <p class="book-author">Frank Herbert</p>
+              <span class="status-badge status-want">Want to Read</span>
+            </div>
           </article>
 
-          <article>
+          <article class="book-card">
             <img
               src="assets/images/cover-1984.jpg"
               alt="Book cover of 1984 by George Orwell"
-              width="120"
-              height="160"
+              class="book-cover"
             />
-            <h3>1984</h3>
-            <p>George Orwell</p>
-            <p>4.5</p>
+            <div class="book-info">
+              <h3 class="book-title">1984</h3>
+              <p class="book-author">George Orwell</p>
+              <span class="status-badge status-finished">Finished</span>
+            </div>
           </article>
 
-          <article>
+          <article class="book-card">
             <img
               src="assets/images/cover-harrypotter.jpg"
               alt="Book cover of Harry Potter by J.K. Rowling"
-              width="120"
-              height="160"
+              class="book-cover"
             />
-            <h3>Harry Potter</h3>
-            <p>J.K. Rowling</p>
-            <p>4.8</p>
+            <div class="book-info">
+              <h3 class="book-title">Harry Potter</h3>
+              <p class="book-author">J.K. Rowling</p>
+              <span class="status-badge status-reading">Reading</span>
+            </div>
           </article>
 
         </div>
@@ -100,18 +104,19 @@
 
     </main>
 
-    <footer>
-      <p>BookNook</p>
-      <p>Read More. Live Better.</p>
-      <nav aria-label="Footer navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="search.html">Search</a></li>
-          <li><a href="shelf.html">My Shelf</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
-
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">BookNook</p>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="search.html" class="footer-link">Search</a></li>
+            <li><a href="shelf.html" class="footer-link">My Shelf</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">&copy; 2026 BookNook. All rights reserved.</p>
+      </div>
     </footer>
 
     <script src="js/main.js"></script>
