@@ -1,4 +1,4 @@
-﻿header {
+header {
   background-color: var(--color-primary);
   height: 90px;
   padding: 0 var(--space-6);
@@ -16,6 +16,11 @@
   height: 80px;
   width: auto;
   object-fit: contain;
+}
+.logo-link:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
 }
 
 .nav-list {
@@ -40,6 +45,11 @@
   color: var(--color-accent);
   outline: none;
 }
+.nav-link:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
 
 .menu-btn {
   display: none;
@@ -54,6 +64,11 @@
 
 .menu-btn:hover {
   transform: scale(1.1);
+}
+.menu-btn:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
 }
 
 .hero-section {
@@ -107,6 +122,11 @@
   transform: translateY(-2px);
   outline: none;
 }
+.hero-btn:focus-visible,
+.add-btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
 
 .featured-section,
 .shelf-section,
@@ -155,6 +175,10 @@
 .book-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+.book-card:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .book-cover {
@@ -281,11 +305,73 @@
   color: var(--color-accent);
   transform: translateX(3px);
 }
+.footer-link:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
 
 .footer-copy {
   font-family: var(--font-body);
   font-size: var(--font-size-sm);
   color: var(--color-text-muted);
+}
+input[type="search"],
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  padding: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="search"]:focus,
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.2);
+}
+
+input[type="search"]:focus-visible,
+input[type="text"]:focus-visible,
+input[type="email"]:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+button[type="submit"] {
+  background-color: var(--color-accent);
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  padding: var(--space-3) var(--space-6);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button[type="submit"]:hover {
+  background-color: var(--color-accent-hover);
+  box-shadow: 0 4px 12px rgba(74, 124, 89, 0.3);
+}
+
+button[type="submit"]:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 1280px) {
@@ -449,4 +535,61 @@
   .footer-copy {
     font-size: 0.8125rem;
   }
+input[type="search"],
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  padding: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="search"]:focus,
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.2);
+}
+
+input[type="search"]:focus-visible,
+input[type="text"]:focus-visible,
+input[type="email"]:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+button[type="submit"] {
+  background-color: var(--color-accent);
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  padding: var(--space-3) var(--space-6);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button[type="submit"]:hover {
+  background-color: var(--color-accent-hover);
+  box-shadow: 0 4px 12px rgba(74, 124, 89, 0.3);
+}
+
+button[type="submit"]:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
 }
