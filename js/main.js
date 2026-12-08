@@ -73,6 +73,29 @@ const books = [
   }
 ];
 
+function getStatusText(status) {
+  if (status === 'want') {
+    return 'Want to Read';
+  } else if (status === 'reading') {
+    return 'Currently Reading';
+  } else if (status === 'finished') {
+    return 'Read';
+  }
+  return status;
+}
+
+function changeBookStatus(bookId, newStatus, badgeElement, selectorElement) {
+  const book = books.find(b => b.id === bookId);
+  if (book) {
+    book.status = newStatus;
+    
+    badgeElement.className = 'status-badge status-' + newStatus;
+    badgeElement.textContent = getStatusText(newStatus);
+    
+    selectorElement.value = newStatus;
+  }
+}
+
 function renderShelf(booksList) {
   const bookGrid = document.getElementById('bookGrid');
   
@@ -105,18 +128,37 @@ function renderShelf(booksList) {
     
     const statusBadge = document.createElement('span');
     statusBadge.className = 'status-badge status-' + book.status;
+    statusBadge.textContent = getStatusText(book.status);
     
-    if (book.status === 'want') {
-      statusBadge.textContent = 'Want to Read';
-    } else if (book.status === 'reading') {
-      statusBadge.textContent = 'Reading';
-    } else if (book.status === 'finished') {
-      statusBadge.textContent = 'Finished';
-    }
+    const statusSelector = document.createElement('select');
+    statusSelector.className = 'status-selector';
+    
+    const optionWant = document.createElement('option');
+    optionWant.value = 'want';
+    optionWant.textContent = 'Want to Read';
+    
+    const optionReading = document.createElement('option');
+    optionReading.value = 'reading';
+    optionReading.textContent = 'Currently Reading';
+    
+    const optionFinished = document.createElement('option');
+    optionFinished.value = 'finished';
+    optionFinished.textContent = 'Read';
+    
+    statusSelector.appendChild(optionWant);
+    statusSelector.appendChild(optionReading);
+    statusSelector.appendChild(optionFinished);
+    
+    statusSelector.value = book.status;
+    
+    statusSelector.addEventListener('change', (e) => {
+      changeBookStatus(book.id, e.target.value, statusBadge, statusSelector);
+    });
     
     bookInfo.appendChild(bookTitle);
     bookInfo.appendChild(bookAuthor);
     bookInfo.appendChild(statusBadge);
+    bookInfo.appendChild(statusSelector);
     
     bookCard.appendChild(bookCover);
     bookCard.appendChild(bookInfo);
