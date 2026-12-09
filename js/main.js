@@ -16,7 +16,7 @@ if (menuBtn && navList) {
   });
 }
 
-let books = [
+const defaultBooks = [
   {
     id: 1,
     title: 'Dune',
@@ -73,6 +73,20 @@ let books = [
   }
 ];
 
+function loadBooks() {
+  const savedBooks = localStorage.getItem('booknookBooks');
+  if (savedBooks) {
+    return JSON.parse(savedBooks);
+  }
+  return defaultBooks;
+}
+
+function saveBooks() {
+  localStorage.setItem('booknookBooks', JSON.stringify(books));
+}
+
+let books = loadBooks();
+
 function getStatusText(status) {
   if (status === 'want') {
     return 'Want to Read';
@@ -93,6 +107,8 @@ function changeBookStatus(bookId, newStatus, badgeElement, selectorElement) {
     badgeElement.textContent = getStatusText(newStatus);
     
     selectorElement.value = newStatus;
+    
+    saveBooks();
   }
 }
 
@@ -100,6 +116,7 @@ function removeBook(bookId) {
   const bookIndex = books.findIndex(b => b.id === bookId);
   if (bookIndex !== -1) {
     books.splice(bookIndex, 1);
+    saveBooks();
     renderShelf(books);
   }
 }
@@ -112,6 +129,17 @@ function renderShelf(booksList) {
   }
   
   bookGrid.innerHTML = '';
+  
+  if (booksList.length === 0) {
+    const emptyMessage = document.createElement('p');
+    emptyMessage.textContent = 'Your shelf is empty. Start adding books to your collection!';
+    emptyMessage.style.textAlign = 'center';
+    emptyMessage.style.color = 'var(--color-text-secondary)';
+    emptyMessage.style.padding = 'var(--space-8)';
+    emptyMessage.style.gridColumn = '1 / -1';
+    bookGrid.appendChild(emptyMessage);
+    return;
+  }
   
   booksList.forEach(book => {
     const bookCard = document.createElement('article');
