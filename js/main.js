@@ -52,24 +52,6 @@ const defaultBooks = [
     status: 'reading',
     dateAdded: '2026-01-25',
     details: 'A boy survives a shipwreck and is stranded on a lifeboat with a Bengal tiger named Richard Parker.'
-  },
-  {
-    id: 5,
-    title: 'The Hobbit',
-    author: 'J.R.R. Tolkien',
-    coverUrl: 'assets/images/cover-hobbit.jpg',
-    status: 'want',
-    dateAdded: '2026-01-18',
-    details: 'Bilbo Baggins embarks on an unexpected adventure with dwarves to reclaim their mountain home.'
-  },
-  {
-    id: 6,
-    title: 'To Kill a Mockingbird',
-    author: 'Harper Lee',
-    coverUrl: 'assets/images/cover-mockingbird.jpg',
-    status: 'finished',
-    dateAdded: '2026-01-12',
-    details: 'A young girl grows up in the American South during the 1930s, witnessing racial injustice.'
   }
 ];
 
