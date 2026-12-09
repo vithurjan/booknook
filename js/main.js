@@ -16,7 +16,7 @@ if (menuBtn && navList) {
   });
 }
 
-const books = [
+let books = [
   {
     id: 1,
     title: 'Dune',
@@ -96,6 +96,14 @@ function changeBookStatus(bookId, newStatus, badgeElement, selectorElement) {
   }
 }
 
+function removeBook(bookId) {
+  const bookIndex = books.findIndex(b => b.id === bookId);
+  if (bookIndex !== -1) {
+    books.splice(bookIndex, 1);
+    renderShelf(books);
+  }
+}
+
 function renderShelf(booksList) {
   const bookGrid = document.getElementById('bookGrid');
   
@@ -109,6 +117,7 @@ function renderShelf(booksList) {
     const bookCard = document.createElement('article');
     bookCard.className = 'book-card';
     bookCard.setAttribute('tabindex', '0');
+    bookCard.setAttribute('data-book-id', book.id);
     
     const bookCover = document.createElement('img');
     bookCover.src = book.coverUrl;
@@ -155,10 +164,16 @@ function renderShelf(booksList) {
       changeBookStatus(book.id, e.target.value, statusBadge, statusSelector);
     });
     
+    const removeBtn = document.createElement('button');
+    removeBtn.className = 'remove-btn';
+    removeBtn.textContent = 'Remove';
+    removeBtn.setAttribute('data-book-id', book.id);
+    
     bookInfo.appendChild(bookTitle);
     bookInfo.appendChild(bookAuthor);
     bookInfo.appendChild(statusBadge);
     bookInfo.appendChild(statusSelector);
+    bookInfo.appendChild(removeBtn);
     
     bookCard.appendChild(bookCover);
     bookCard.appendChild(bookInfo);
@@ -168,5 +183,14 @@ function renderShelf(booksList) {
 }
 
 if (document.getElementById('bookGrid')) {
+  const bookGrid = document.getElementById('bookGrid');
+  
+  bookGrid.addEventListener('click', (e) => {
+    if (e.target.classList.contains('remove-btn')) {
+      const bookId = parseInt(e.target.getAttribute('data-book-id'));
+      removeBook(bookId);
+    }
+  });
+  
   renderShelf(books);
 }
