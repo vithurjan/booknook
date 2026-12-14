@@ -14,6 +14,38 @@ if (menuBtn && navList) {
   });
 }
 
+
+const themeToggleBtn = document.querySelector('.theme-toggle-btn');
+const themeIcon = document.querySelector('.theme-icon');
+
+function loadTheme() {
+  const savedTheme = localStorage.getItem('booknookTheme');
+  if (savedTheme === 'dark') {
+    document.body.classList.add('dark-mode');
+    themeIcon.textContent = '☀️';
+  } else {
+    document.body.classList.remove('dark-mode');
+    themeIcon.textContent = '🌙';
+  }
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('dark-mode');
+  const isDark = document.body.classList.contains('dark-mode');
+  
+  if (isDark) {
+    themeIcon.textContent = '☀️';
+    localStorage.setItem('booknookTheme', 'dark');
+  } else {
+    themeIcon.textContent = '🌙';
+    localStorage.setItem('booknookTheme', 'light');
+  }
+}
+
+if (themeToggleBtn) {
+  themeToggleBtn.addEventListener('click', toggleTheme);
+  loadTheme();
+}
 const defaultBooks = [
   {
     id: 1,
