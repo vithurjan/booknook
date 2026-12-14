@@ -49,3 +49,20 @@
   --max-width:     1200px;
   --header-height: 64px;
 }
+
+body.dark-mode {
+  --color-primary:         #e0e0e0;
+  --color-accent:          #5fc97a;
+  --color-accent-hover:    #4fb869;
+  --color-background:      #121212;
+  --color-surface:         #1e1e1e;
+  --color-border:          #333333;
+  --color-text-primary:    #e0e0e0;
+  --color-text-secondary:  #b0b0b0;
+  --color-text-muted:      #808080;
+  --color-text-light:      #ffffff;
+  --color-status-want:     #ff9d5c;
+  --color-status-reading:  #5a9eff;
+  --color-status-finished: #5fc97a;
+  --color-accent-light:    rgba(95, 201, 122, 0.1);
+}
