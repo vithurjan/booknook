@@ -1299,3 +1299,80 @@ body.dark-mode .theme-toggle-btn:hover {
     font-size: 22px;
   }
 }
+
+
+.message-box {
+  text-align: center;
+  padding: var(--space-8);
+  margin: var(--space-6) 0;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+}
+
+.message-box p {
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.message-box.error {
+  background-color: rgba(211, 47, 47, 0.1);
+  border-color: #d32f2f;
+}
+
+.message-box.error p {
+  color: #d32f2f;
+}
+
+body.dark-mode .message-box {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+body.dark-mode .message-box.error {
+  background-color: rgba(211, 47, 47, 0.15);
+  border-color: #ef5350;
+}
+
+body.dark-mode .message-box.error p {
+  color: #ef5350;
+}
+
+.message-box {
+  text-align: center;
+  padding: var(--space-8);
+  margin: var(--space-6) 0;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+}
+
+.message-box p {
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.message-box.error {
+  background-color: rgba(211, 47, 47, 0.1);
+  border-color: #d32f2f;
+}
+
+.message-box.error p {
+  color: #d32f2f;
+}
+
+body.dark-mode .message-box {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+body.dark-mode .message-box.error {
+  background-color: rgba(211, 47, 47, 0.15);
+  border-color: #ef5350;
+}
+
+body.dark-mode .message-box.error p {
+  color: #ef5350;
+}

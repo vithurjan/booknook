@@ -1,4 +1,4 @@
-const menuBtn = document.querySelector('.menu-btn');
+﻿const menuBtn = document.querySelector('.menu-btn');
 const navList = document.querySelector('.nav-list');
 
 if (menuBtn && navList) {
@@ -13,7 +13,6 @@ if (menuBtn && navList) {
     }
   });
 }
-
 
 const themeToggleBtn = document.querySelector('.theme-toggle-btn');
 const themeIcon = document.querySelector('.theme-icon');
@@ -32,7 +31,7 @@ function loadTheme() {
 function toggleTheme() {
   document.body.classList.toggle('dark-mode');
   const isDark = document.body.classList.contains('dark-mode');
-  
+
   if (isDark) {
     themeIcon.textContent = '☀️';
     localStorage.setItem('booknookTheme', 'dark');
@@ -46,6 +45,7 @@ if (themeToggleBtn) {
   themeToggleBtn.addEventListener('click', toggleTheme);
   loadTheme();
 }
+
 const defaultBooks = [
   {
     id: 1,

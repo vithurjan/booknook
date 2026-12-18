@@ -59,62 +59,18 @@
 
       <section class="search-results-section" aria-labelledby="results-heading">
 
-        <h2 id="results-heading" class="section-title">Search Results <span class="results-count">(24 found)</span></h2>
+        <h2 id="results-heading" class="section-title">Search Results <span class="results-count"></span></h2>
+
+        <div id="loading-message" class="message-box" style="display: none;">
+          <p>🔍 Searching for books...</p>
+        </div>
+
+        <div id="error-message" class="message-box error" style="display: none;">
+          <p></p>
+        </div>
 
         <div class="book-grid">
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-dune.jpg"
-              alt="Book cover of Dune by Frank Herbert"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">Dune</h3>
-              <p class="book-author">Frank Herbert</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-lifeofpi.jpg"
-              alt="Book cover of Life of Pi by Yann Martel"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">Life of Pi</h3>
-              <p class="book-author">Yann Martel</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-harrypotter.jpg"
-              alt="Book cover of Harry Potter by J.K. Rowling"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">Harry Potter</h3>
-              <p class="book-author">J.K. Rowling</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-1984.jpg"
-              alt="Book cover of 1984 by George Orwell"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">1984</h3>
-              <p class="book-author">George Orwell</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
+          <p id="initial-message" style="text-align: center; padding: 2rem; color: var(--color-text-secondary); grid-column: 1 / -1;">Enter a book title to search.</p>
         </div>
 
       </section>
@@ -136,6 +92,7 @@
       </div>
     </footer>
 
+    <script src="js/search.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
