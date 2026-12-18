@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Search Books – BookNook</title>
+    <title>Search Books Ã¢â‚¬â€œ BookNook</title>
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/styles.css" />
@@ -25,6 +25,10 @@
           <li><a href="about.html" class="nav-link">About</a></li>
         </ul>
       </nav>
+
+      <button class="theme-toggle-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+      </button>
 
       <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
         &#9776;
@@ -55,62 +59,18 @@
 
       <section class="search-results-section" aria-labelledby="results-heading">
 
-        <h2 id="results-heading" class="section-title">Search Results <span class="results-count">(24 found)</span></h2>
+        <h2 id="results-heading" class="section-title">Search Results <span class="results-count"></span></h2>
+
+        <div id="loading-message" class="message-box" style="display: none;">
+          <p>🔍 Searching for books...</p>
+        </div>
+
+        <div id="error-message" class="message-box error" style="display: none;">
+          <p></p>
+        </div>
 
         <div class="book-grid">
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-alchemist.jpg"
-              alt="Book cover of The Alchemist by Paulo Coelho"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">The Alchemist</h3>
-              <p class="book-author">Paulo Coelho</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-lifeofpi.jpg"
-              alt="Book cover of Life of Pi by Yann Martel"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">Life of Pi</h3>
-              <p class="book-author">Yann Martel</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-mockingbird.jpg"
-              alt="Book cover of To Kill a Mockingbird by Harper Lee"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">To Kill a Mockingbird</h3>
-              <p class="book-author">Harper Lee</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
-          <article class="book-card" tabindex="0">
-            <img
-              src="assets/images/cover-pride.jpg"
-              alt="Book cover of Pride and Prejudice by Jane Austen"
-              class="book-cover"
-            />
-            <div class="book-info">
-              <h3 class="book-title">Pride and Prejudice</h3>
-              <p class="book-author">Jane Austen</p>
-              <button type="button" class="add-btn">Add to Shelf</button>
-            </div>
-          </article>
-
+          <p id="initial-message" style="text-align: center; padding: 2rem; color: var(--color-text-secondary); grid-column: 1 / -1;">Enter a book title to search.</p>
         </div>
 
       </section>
@@ -132,6 +92,7 @@
       </div>
     </footer>
 
+    <script src="js/search.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
